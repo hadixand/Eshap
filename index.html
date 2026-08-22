@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Esha Gull ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    color:#432b3b;
+    background:
+        radial-gradient(circle at 10% 10%,rgba(255,150,200,.25),transparent 30%),
+        radial-gradient(circle at 90% 20%,rgba(180,140,255,.25),transparent 30%),
+        linear-gradient(135deg,#fff0f6,#f7efff,#fff5f8);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* LOADER */
+#loader{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#ffeaf3,#f0e8ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:99999;
+    transition:.8s;
+}
+
+.loader-box{
+    text-align:center;
+}
+
+.loader-heart{
+    font-size:75px;
+    animation:beat 1.1s infinite;
+}
+
+.loader-box h2{
+    font-family:Pacifico,cursive;
+    color:#d84d88;
+    margin-top:15px;
+}
+
+.loader-box p{
+    margin-top:10px;
+    color:#846578;
+}
+
+.loading-line{
+    width:190px;
+    height:5px;
+    background:#ead5e0;
+    border-radius:20px;
+    margin:20px auto;
+    overflow:hidden;
+}
+
+.loading-line span{
+    display:block;
+    height:100%;
+    width:0;
+    background:linear-gradient(90deg,#ff6fa8,#a77af5);
+    animation:load 2.2s forwards;
+}
+
+/* MUSIC */
+.music{
+    position:fixed;
+    right:18px;
+    top:18px;
+    width:52px;
+    height:52px;
+    border:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(10px);
+    font-size:20px;
+    cursor:pointer;
+    z-index:5000;
+    box-shadow:0 10px 30px rgba(80,40,70,.12);
+}
+
+/* FLOATING HEARTS */
+.heart{
+    position:fixed;
+    bottom:-50px;
+    pointer-events:none;
+    z-index:1;
+    animation:floatUp linear forwards;
+}
+
+/* SECTIONS */
+section{
+    width:min(1050px,92%);
+    margin:auto;
+    padding:85px 0;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-card{
+    width:min(780px,100%);
+    padding:55px 30px;
+    border-radius:38px;
+    background:rgba(255,255,255,.58);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.9);
+    box-shadow:0 25px 80px rgba(100,50,80,.13);
+}
+
+.badge{
+    display:inline-block;
+    background:white;
+    color:#d64e87;
+    padding:9px 18px;
+    border-radius:50px;
+    font-weight:700;
+}
+
+.hero h1{
+    font-family:Pacifico,cursive;
+    color:#d84e89;
+    font-size:clamp(43px,8vw,78px);
+    margin:25px 0 10px;
+}
+
+.hero h2{
+    font-size:clamp(20px,4vw,30px);
+}
+
+.hero p{
+    max-width:620px;
+    margin:22px auto;
+    line-height:1.9;
+    color:#76596c;
+}
+
+.btn{
+    border:0;
+    padding:15px 25px;
+    border-radius:50px;
+    color:white;
+    font-weight:700;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ec6499,#a67af2);
+    box-shadow:0 12px 30px rgba(200,80,140,.25);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px) scale(1.02);
+}
+
+/* TITLES */
+.title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.title span{
+    color:#d84e89;
+    font-weight:700;
+}
+
+.title h2{
+    font-family:Pacifico,cursive;
+    font-size:clamp(30px,5vw,46px);
+    color:#513447;
+    margin:10px 0;
+}
+
+.title p{
+    color:#806878;
+}
+
+/* CARE */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.card{
+    background:rgba(255,255,255,.76);
+    border-radius:27px;
+    padding:28px 18px;
+    text-align:center;
+    border:1px solid white;
+    box-shadow:0 15px 40px rgba(90,50,80,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+}
+
+.card .emoji{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:8px;
+}
+
+.card p{
+    font-size:14px;
+    color:#806878;
+    line-height:1.65;
+}
+
+/* LOVE LETTER */
+.letter{
+    background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,237,246,.85));
+    border-radius:35px;
+    padding:45px 30px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(100,50,80,.1);
+}
+
+.big-heart{
+    font-size:65px;
+    animation:beat 1.5s infinite;
+}
+
+.typing{
+    max-width:720px;
+    min-height:120px;
+    margin:20px auto;
+    font-size:18px;
+    line-height:1.9;
+    color:#63495a;
+}
+
+/* MOOD */
+.moods{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.mood{
+    border:0;
+    border-radius:25px;
+    padding:25px 10px;
+    background:rgba(255,255,255,.8);
+    cursor:pointer;
+    font-size:32px;
+    box-shadow:0 10px 30px rgba(90,50,80,.07);
+    transition:.25s;
+}
+
+.mood:hover{
+    transform:scale(1.05);
+}
+
+.mood span{
+    display:block;
+    margin-top:8px;
+    font-size:14px;
+    font-weight:700;
+    color:#684d60;
+}
+
+.mood-result{
+    text-align:center;
+    min-height:50px;
+    margin-top:25px;
+    color:#d24e85;
+    font-weight:700;
+}
+
+/* HUG */
+.hug-section{
+    text-align:center;
+}
+
+.hug{
+    width:175px;
+    height:175px;
+    border:0;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ff8eb8,#ae87f5);
+    color:white;
+    font-size:68px;
+    cursor:pointer;
+    box-shadow:0 20px 50px rgba(190,80,140,.3);
+    transition:.3s;
+}
+
+.hug:hover{
+    transform:scale(1.08);
+}
+
+.hug-text{
+    margin-top:25px;
+    font-size:20px;
+    color:#b44e7d;
+    font-weight:600;
+}
+
+/* OPEN WHEN */
+.open-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.open-card{
+    background:rgba(255,255,255,.8);
+    border-radius:27px;
+    padding:28px;
+    text-align:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.open-card:hover{
+    transform:translateY(-6px);
+}
+
+.open-icon{
+    font-size:42px;
+}
+
+.open-card h3{
+    margin:14px 0 5px;
+}
+
+.open-card small{
+    color:#927384;
+}
+
+.hidden{
+    display:none;
+    margin-top:18px;
+    color:#d14e85;
+    line-height:1.7;
+}
+
+/* SECRET */
+.secret{
+    max-width:620px;
+    margin:auto;
+    background:rgba(255,255,255,.8);
+    border-radius:32px;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:0 20px 55px rgba(100,50,80,.1);
+}
+
+.secret-icon{
+    font-size:55px;
+}
+
+.input{
+    width:100%;
+    padding:15px;
+    margin:18px 0;
+    border:2px solid #efc8db;
+    border-radius:15px;
+    outline:none;
+    font-size:16px;
+}
+
+.secret-result{
+    min-height:45px;
+    margin-top:18px;
+    color:#d14e85;
+    font-weight:600;
+}
+
+/* FINAL */
+.final{
+    text-align:center;
+    padding-bottom:110px;
+}
+
+.final-card{
+    background:linear-gradient(135deg,#fff,#fff0f6);
+    padding:55px 25px;
+    border-radius:38px;
+    box-shadow:0 25px 70px rgba(100,50,80,.13);
+}
+
+.final-card h2{
+    font-family:Pacifico,cursive;
+    color:#d84e89;
+    font-size:43px;
+    margin:15px 0;
+}
+
+.final-card p{
+    max-width:680px;
+    margin:auto;
+    line-height:1.9;
+    color:#745969;
+}
+
+.signature{
+    margin-top:25px;
+    font-family:Pacifico,cursive;
+    color:#a66bd2;
+    font-size:25px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    color:#947687;
+    font-size:13px;
+}
+
+/* CONFETTI */
+.confetti{
+    position:fixed;
+    top:-20px;
+    width:9px;
+    height:14px;
+    z-index:9999;
+    animation:fall 3s linear forwards;
+}
+
+/* ANIMATION */
+@keyframes beat{
+    0%,100%{transform:scale(1)}
+    15%{transform:scale(1.18)}
+    30%{transform:scale(1)}
+    45%{transform:scale(1.1)}
+}
+
+@keyframes load{
+    to{width:100%}
+}
+
+@keyframes floatUp{
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* MOBILE */
+@media(max-width:800px){
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .moods{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .open-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:500px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero-card{
+        padding:45px 20px;
+    }
+
+    .cards{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .card{
+        padding:22px 12px;
+    }
+
+    .typing{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div id="loader">
+    <div class="loader-box">
+        <div class="loader-heart">💗</div>
+        <h2>Something special for Esha Gull...</h2>
+        <p>Made with love by Abdullah ❤️</p>
+
+        <div class="loading-line">
+            <span></span>
+        </div>
+    </div>
+</div>
+
+<!-- MUSIC -->
+<button class="music" id="musicBtn" onclick="toggleMusic()">🎵</button>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-card">
+
+        <div class="badge">
+            🌷 Especially for Esha Gull
+        </div>
+
+        <h1>Hey Esha Gull ❤️</h1>
+
+        <h2>Today, you don't have to be strong.</h2>
+
+        <p>
+            I made this little place just for you.
+            No pressure. No expectations.
+            Just a little love, comfort and a reminder
+            that Abdullah is always here for you. 🫂
+        </p>
+
+        <button class="btn" onclick="go('care')">
+            Open Your Surprise 💌
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- CARE -->
+<section id="care">
+
+    <div class="title">
+
+        <span>🌸 FOR ESHA</span>
+
+        <h2>Little reminders for you</h2>
+
+        <p>
+            Because your comfort matters to me.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🛌</div>
+            <h3>Rest, Esha</h3>
+            <p>
+                You don't need to be productive all the time.
+                Take your time and rest.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💧</div>
+            <h3>Stay Hydrated</h3>
+            <p>
+                Keep some water nearby and remember to drink.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">☕</div>
+            <h3>Get Cozy</h3>
+            <p>
+                Get comfortable and do whatever makes
+                your day a little easier.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🫶</div>
+            <h3>Be Gentle</h3>
+            <p>
+                Be kind to yourself today, Esha.
+                You deserve care too.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LOVE LETTER -->
+<section>
+
+    <div class="title">
+
+        <span>💌 FROM ABDULLAH</span>
+
+        <h2>A little message for Esha</h2>
+
+    </div>
+
+    <div class="letter">
+
+        <div class="big-heart">❤️</div>
+
+        <div class="typing" id="typing"></div>
+
+        <button class="btn" onclick="typeMessage()">
+            Read it again 💗
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- MOOD -->
+<section>
+
+    <div class="title">
+
+        <span>🎀 TELL ABDULLAH</span>
+
+        <h2>How are you feeling, Esha?</h2>
+
+        <p>
+            Pick one. You don't even have to explain.
+        </p>
+
+    </div>
+
+    <div class="moods">
+
+        <button class="mood" onclick="mood('okay')">
+            😊
+            <span>I'm okay</span>
+        </button>
+
+        <button class="mood" onclick="mood('sad')">
+            🥺
+            <span>Feeling low</span>
+        </button>
+
+        <button class="mood" onclick="mood('pain')">
+            😣
+            <span>Not feeling good</span>
+        </button>
+
+        <button class="mood" onclick="mood('need')">
+            🫂
+            <span>I need you</span>
+        </button>
+
+    </div>
+
+    <div class="mood-result" id="moodResult"></div>
+
+</section>
+
+
+<!-- HUG -->
+<section class="hug-section">
+
+    <div class="title">
+
+        <span>🫂 EMERGENCY HUG</span>
+
+        <h2>Esha needs a hug?</h2>
+
+        <p>
+            Press the button and receive one from Abdullah.
+        </p>
+
+    </div>
+
+    <button class="hug" onclick="hug()">
+        🫂
+    </button>
+
+    <div class="hug-text" id="hugText">
+        Tap me, Esha ❤️
+    </div>
+
+</section>
+
+
+<!-- OPEN WHEN -->
+<section>
+
+    <div class="title">
+
+        <span>💗 OPEN WHEN...</span>
+
+        <h2>Messages from Abdullah</h2>
+
+        <p>
+            Whenever Esha needs a little comfort.
+        </p>
+
+    </div>
+
+    <div class="open-grid">
+
+        <div class="open-card" onclick="openCard(this)">
+
+            <div class="open-icon">🥺</div>
+
+            <h3>You're feeling low</h3>
+
+            <small>Tap to open</small>
+
+            <div class="hidden">
+                Hey Esha, breathe slowly. ❤️
+                One difficult moment doesn't define your whole day.
+                You don't have to pretend you're okay.
+                I'm here for you.
+            </div>
+
+        </div>
+
+
+        <div class="open-card" onclick="openCard(this)">
+
+            <div class="open-icon">🌙</div>
+
+            <h3>You need rest</h3>
+
+            <small>Tap to open</small>
+
+            <div class="hidden">
+                Put everything aside for a while.
+                Get comfortable, close your eyes and rest.
+                You deserve a peaceful moment, Esha. 🌷
+            </div>
+
+        </div>
+
+
+        <div class="open-card" onclick="openCard(this)">
+
+            <div class="open-icon">🫂</div>
+
+            <h3>You need Abdullah</h3>
+
+            <small>Tap to open</small>
+
+            <div class="hidden">
+                Imagine Abdullah giving you the biggest hug ever.
+                No talking. No questions.
+                Just a warm hug until you feel a little better. ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECRET -->
+<section>
+
+    <div class="title">
+
+        <span>🔐 SECRET MESSAGE</span>
+
+        <h2>Only Esha can unlock this</h2>
+
+        <p>
+            There's something hidden here for you.
+        </p>
+
+    </div>
+
+    <div class="secret">
+
+        <div class="secret-icon">🔒</div>
+
+        <p style="margin-top:12px">
+            Enter your secret word.
+        </p>
+
+        <input
+            class="input"
+            id="secretInput"
+            type="password"
+            placeholder="Secret word..."
+        >
+
+        <button class="btn" onclick="unlock()">
+            Unlock ❤️
+        </button>
+
+        <div class="secret-result" id="secretResult"></div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL -->
+<section class="final">
+
+    <div class="final-card">
+
+        <div style="font-size:55px">
+            🌷💗🌷
+        </div>
+
+        <h2>Esha, one last thing...</h2>
+
+        <p>
+            You never have to pretend that you're okay around me.
+            If you're happy, I'll celebrate with you.
+            If you're sad, I'll stay.
+            If you need space, I'll understand.
+            And if you need a hug, I'll send you a thousand. 🫂
+            <br><br>
+            Take care of yourself, beautiful.
+            You matter to me more than you know. ❤️
+        </p>
+
+        <div class="signature">
+            Always here for you — Abdullah ❤️
+        </div>
+
+        <br>
+
+        <button class="btn" onclick="surprise()">
+            One Last Surprise ✨
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    Made especially for Esha Gull by Abdullah ❤️
+</footer>
+
+</main>
+
+
+<script>
+
+/* LOADER */
+window.addEventListener("load",function(){
+
+    setTimeout(function(){
+
+        const loader=document.getElementById("loader");
+
+        loader.style.opacity="0";
+        loader.style.visibility="hidden";
+
+    },2300);
+
+});
+
+
+/* SCROLL */
+function go(id){
+
+    document.getElementById(id).scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+/* TYPING MESSAGE */
+
+const message =
+"Hey Esha Gull ❤️ I know you're not feeling your best right now, so I just wanted to remind you that you don't have to do anything for me. Rest, relax and take care of yourself. If you're uncomfortable, just remember that Abdullah is here to listen, make you smile and stay beside you. You are precious to me even on the days when you don't feel your best. Please be gentle with yourself today. 🫶🌷";
+
+let typingTimer;
+
+function typeMessage(){
+
+    clearInterval(typingTimer);
+
+    const box=document.getElementById("typing");
+
+    box.textContent="";
+
+    let i=0;
+
+    typingTimer=setInterval(function(){
+
+        box.textContent+=message.charAt(i);
+
+        i++;
+
+        if(i>=message.length){
+
+            clearInterval(typingTimer);
+
+        }
+
+    },20);
+
+}
+
+setTimeout(typeMessage,2800);
+
+
+/* MOOD */
+
+function mood(type){
+
+    const result=document.getElementById("moodResult");
+
+    const messages={
+
+        okay:
+        "Yayyy Esha 🥹❤️ I'm happy you're feeling okay. Keep that beautiful smile!",
+
+        sad:
+        "Come here Esha 🫂❤️ You don't need to explain anything. Abdullah is sending extra love.",
+
+        pain:
+        "I'm sorry you're uncomfortable, Esha 🥺🌷 Please rest and take care of yourself. I'm here.",
+
+        need:
+        "INCOMING HUG FOR ESHA!!! 🫂💗 Imagine Abdullah holding you and not letting go."
+
+    };
+
+    result.textContent=messages[type];
+
+    hearts(10);
+
+}
+
+
+/* HUG */
+
+function hug(){
+
+    const text=document.getElementById("hugText");
+
+    text.innerHTML=
+        "🫂 HUG DELIVERED TO ESHA! ❤️<br>" +
+        "<small>Abdullah is holding you a little tighter today.</small>";
+
+    hearts(18);
+
+}
+
+
+/* OPEN WHEN */
+
+function openCard(card){
+
+    const hidden=card.querySelector(".hidden");
+
+    if(hidden.style.display==="block"){
+
+        hidden.style.display="none";
+
+    }else{
+
+        hidden.style.display="block";
+
+    }
+
+}
+
+
+/* SECRET */
+
+function unlock(){
+
+    const input=document
+        .getElementById("secretInput")
+        .value
+        .trim()
+        .toLowerCase();
+
+    const result=document
+        .getElementById("secretResult");
+
+    /*
+       CHANGE PASSWORD HERE
+       Current password = esha
+    */
+
+    if(input==="esha"){
+
+        result.innerHTML=
+        "🔓 Unlocked, Esha! ❤️<br><br>" +
+        "You are one of the most special people in my life. " +
+        "No matter what kind of day you're having, " +
+        "I hope you always remember that you are loved, " +
+        "appreciated and cared for. 🌷🫂";
+
+        hearts(25);
+
+    }else{
+
+        result.textContent=
+        "❌ Wrong password 😭 Try again, Esha.";
+
+    }
+
+}
+
+
+/* MUSIC */
+
+let playing=false;
+
+function toggleMusic(){
+
+    const music=document.getElementById("music");
+    const button=document.getElementById("musicBtn");
+
+    if(!playing){
+
+        music.play().catch(function(){
+
+            alert("Put music.mp3 beside index.html first 🎵");
+
+        });
+
+        button.textContent="🔊";
+        playing=true;
+
+    }else{
+
+        music.pause();
+
+        button.textContent="🎵";
+
+        playing=false;
+
+    }
+
+}
+
+
+/* HEARTS */
+
+const symbols=[
+    "❤️",
+    "💗",
+    "💕",
+    "💖",
+    "💞",
+    "🌸",
+    "✨"
+];
+
+function heart(){
+
+    const el=document.createElement("div");
+
+    el.className="heart";
+
+    el.textContent=
+        symbols[Math.floor(Math.random()*symbols.length)];
+
+    el.style.left=
+        Math.random()*100+"vw";
+
+    el.style.fontSize=
+        (14+Math.random()*20)+"px";
+
+    el.style.animationDuration=
+        (5+Math.random()*6)+"s";
+
+    document.body.appendChild(el);
+
+    setTimeout(function(){
+
+        el.remove();
+
+    },11000);
+
+}
+
+setInterval(heart,900);
+
+
+function hearts(amount){
+
+    for(let i=0;i<amount;i++){
+
+        setTimeout(heart,i*100);
+
+    }
+
+}
+
+
+/* FINAL SURPRISE */
+
+function surprise(){
+
+    hearts(50);
+
+    for(let i=0;i<100;i++){
+
+        setTimeout(function(){
+
+            const c=document.createElement("div");
+
+            c.className="confetti";
+
+            c.style.left=
+                Math.random()*100+"vw";
+
+            c.style.animationDuration=
+                (2+Math.random()*3)+"s";
+
+            c.style.background=[
+                "#ff6fa8",
+                "#c18cff",
+                "#ffd166",
+                "#ff8fab",
+                "#8bd3dd"
+            ][Math.floor(Math.random()*5)];
+
+            document.body.appendChild(c);
+
+            setTimeout(function(){
+                c.remove();
+            },5000);
+
+        },i*20);
+
+    }
+
+    setTimeout(function(){
+
+        alert(
+            "❤️ Esha Gull...\n\n" +
+            "I hope this little website made you smile.\n\n" +
+            "Take care of yourself, rest well,\n" +
+            "and remember...\n\n" +
+            "Abdullah is always here for you. 🫂🌷"
+        );
+
+    },700);
+
+}
+
+</script>
+
+</body>
+</html>
